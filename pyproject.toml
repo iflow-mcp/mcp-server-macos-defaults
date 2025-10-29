@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-macos-defaults"
+name = "iflow-mcp_mcp-server-macos-defaults"
 version = "0.1.2"
 description = "MCP server for reading/writing macOS defaults (settings)"
 readme = "README.md"
@@ -15,3 +15,6 @@ build-backend = "hatchling.build"
 
 [project.scripts]
 mcp-server-macos-defaults = "mcp_server_macos_defaults:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_server_macos_defaults"]
